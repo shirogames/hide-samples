@@ -1,0 +1,125 @@
+{
+	"images": [
+		{
+			"uri": "checker_F.png"
+		}
+	],
+	"asset": {
+		"version": "2.0",
+		"generator": "Heaps glTF test generator"
+	},
+	"accessors": [
+		{
+			"count": 24,
+			"max": [
+				0.5,
+				1,
+				0.5
+			],
+			"min": [
+				-0.5,
+				0,
+				-0.5
+			],
+			"bufferView": 0,
+			"type": "VEC3",
+			"componentType": 5126
+		},
+		{
+			"count": 24,
+			"bufferView": 1,
+			"type": "VEC3",
+			"componentType": 5126
+		},
+		{
+			"count": 24,
+			"bufferView": 2,
+			"type": "VEC2",
+			"componentType": 5126
+		},
+		{
+			"count": 36,
+			"bufferView": 3,
+			"type": "SCALAR",
+			"componentType": 5123
+		}
+	],
+	"scene": 0,
+	"textures": [
+		{
+			"source": 0
+		}
+	],
+	"nodes": [
+		{
+			"name": "Cube",
+			"mesh": 0
+		}
+	],
+	"meshes": [
+		{
+			"name": "Cube",
+			"primitives": [
+				{
+					"material": 0,
+					"attributes": {
+						"POSITION": 0,
+						"TEXCOORD_0": 2,
+						"NORMAL": 1
+					},
+					"indices": 3
+				}
+			]
+		}
+	],
+	"buffers": [
+		{
+			"uri": "textured_external.bin",
+			"byteLength": 840
+		}
+	],
+	"materials": [
+		{
+			"pbrMetallicRoughness": {
+				"baseColorTexture": {
+					"index": 0
+				}
+			},
+			"name": "Checker"
+		}
+	],
+	"scenes": [
+		{
+			"name": "Scene",
+			"nodes": [
+				0
+			]
+		}
+	],
+	"bufferViews": [
+		{
+			"buffer": 0,
+			"target": 34962,
+			"byteOffset": 0,
+			"byteLength": 288
+		},
+		{
+			"buffer": 0,
+			"target": 34962,
+			"byteOffset": 288,
+			"byteLength": 288
+		},
+		{
+			"buffer": 0,
+			"target": 34962,
+			"byteOffset": 576,
+			"byteLength": 192
+		},
+		{
+			"buffer": 0,
+			"target": 34963,
+			"byteOffset": 768,
+			"byteLength": 72
+		}
+	]
+}

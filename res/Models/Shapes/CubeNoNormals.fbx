@@ -1,0 +1,69 @@
+; FBX 7.4.0 project file
+; Généré manuellement sans LayerElementNormal
+; ----------------------------------------------------
+
+FBXHeaderExtension:  {
+	FBXHeaderVersion: 1003
+	FBXVersion: 7400
+}
+
+GlobalSettings:  {
+	Version: 1000
+	UpAxis: 2
+	UpAxisSign: 1
+	FrontAxis: 1
+	FrontAxisSign: -1
+	CoordAxis: 0
+	CoordAxisSign: 1
+	OriginalUpAxis: 2
+	OriginalUpAxisSign: 1
+	UnitScaleFactor: 1.0
+}
+
+; Définition des éléments présents dans le fichier
+Definitions:  {
+	Version: 100
+	Count: 3
+	ObjectType: "Model" {
+		Count: 1
+	}
+	ObjectType: "Geometry" {
+		Count: 1
+	}
+}
+
+; Données géométriques brutes
+Objects:  {
+	Geometry: 1001, "Geometry::Cube", "Mesh" {
+		; Les 24 coordonnées XYZ formant les 8 sommets du cube
+		Vertices: *24 {
+			a: -1.0,-1.0,-1.0,1.0,-1.0,-1.0,1.0,1.0,-1.0,-1.0,1.0,-1.0,-1.0,-1.0,1.0,1.0,-1.0,1.0,1.0,1.0,1.0,-1.0,1.0,1.0
+		} 
+		; Indexation des sommets pour former les 6 faces du cube
+		; Le dernier index de chaque face est négatif conformément à la spécification FBX
+		PolygonVertexIndex: *24 {
+			a: 0,1,2,-4,4,5,1,-1,5,6,2,-2,2,6,7,-4,0,3,7,-5,0,4,5,-2
+		}
+		GeometryVersion: 124
+		
+		; [NOTE] Le bloc LayerElementNormal a été volontairement supprimé ici.
+	}
+
+	; Nœud 3D pour instancier la géométrie dans la scène
+	Model: 1002, "Model::Cube", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "", "",0
+		}
+		Shading: Lcl
+		Culling: CullingOff
+	}
+}
+
+; Liaisons logiques (La géométrie 1001 est reliée au Model 1002, lui-même relié à la racine 0)
+Connections:  {
+	C: "OO", 1002, 0
+	C: "OO", 1001, 1002
+}
