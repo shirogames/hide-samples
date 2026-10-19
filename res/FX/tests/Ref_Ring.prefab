@@ -1,0 +1,20 @@
+{
+	"type": "object",
+	"name": "Ref_Ring",
+	"children": [
+		{
+			"type": "polygon",
+			"name": "ring",
+			"kind": 1,
+			"args": [ 24, 360, 0.6, 2 ],
+			"children": [
+				{
+					"type": "material",
+					"name": "material",
+					"props": { "PBR": { "mode": "BeforeTonemapping", "blend": "Add", "shadows": false, "culling": "None", "colorMask": 255, "depthTest": "Less", "emissive": 1.5 } },
+					"diffuseMap": "Textures/Alphas/Gradient_Cyl.jpg"
+				}
+			]
+		}
+	]
+}
