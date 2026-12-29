@@ -1,0 +1,86 @@
+{
+	"skinned_anim.fbx/Tube": {
+		"dynamicBones": [
+			{
+				"name": "Bone1",
+				"slackness": 0,
+				"stiffness": 1,
+				"resistance": 1,
+				"damping": 1,
+				"additive": false,
+				"globalForce": {
+					"x": 0,
+					"y": 0,
+					"z": 0
+				},
+				"lockAxis": {
+					"x": 0,
+					"y": 0,
+					"z": 0
+				}
+			},
+			{
+				"name": "Bone2",
+				"slackness": 0,
+				"stiffness": 0.0533,
+				"resistance": 1,
+				"damping": 1,
+				"additive": false,
+				"globalForce": {
+					"x": 0,
+					"y": 0,
+					"z": 0
+				},
+				"lockAxis": {
+					"x": 0,
+					"y": 0,
+					"z": 0
+				}
+			}
+		],
+		"dynamicChains": [
+			{
+				"root": "Bone0",
+				"stiffness": {
+					"value": 1,
+					"curve": {
+						"type": "curve",
+						"name": "stiffness",
+						"keys": [
+							{
+								"time": 0,
+								"value": 1,
+								"mode": 2
+							},
+							{
+								"time": 1,
+								"value": 0.05333374023437498,
+								"mode": 2
+							}
+						]
+					}
+				},
+				"damping": {
+					"value": 1
+				},
+				"resistance": {
+					"value": 1
+				},
+				"slackness": {
+					"value": 0
+				},
+				"additive": false,
+				"lockAxis": {
+					"x": 0,
+					"y": 0,
+					"z": 0
+				},
+				"globalForce": {
+					"x": 0,
+					"y": 0,
+					"z": 0
+				}
+			}
+		]
+	}
+}

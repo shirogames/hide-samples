@@ -16,7 +16,7 @@
 				{
 					"type": "subFX",
 					"name": "Sparks_A",
-					"source": "tests/FX_SubFX_Child.fx",
+					"source": "FX/tests/FX_SubFX_Child.fx",
 					"time": 0.45,
 					"x": 1.2,
 					"y": -1.2,
@@ -25,7 +25,7 @@
 				{
 					"type": "subFX",
 					"name": "Sparks_B",
-					"source": "tests/FX_SubFX_Child.fx",
+					"source": "FX/tests/FX_SubFX_Child.fx",
 					"time": 1.7,
 					"duration": 0.8,
 					"x": -1.2,

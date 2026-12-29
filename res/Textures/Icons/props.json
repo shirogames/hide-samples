@@ -1,0 +1,9 @@
+{
+	"fs.convert": {
+		"Textures/Icons/star.svg": {
+			"convert": "png",
+			"size": 128,
+			"priority": 10000000
+		}
+	}
+}

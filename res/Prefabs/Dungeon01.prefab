@@ -108,6 +108,17 @@
 					"rotationZ": 180
 				}
 			]
+		},
+		{
+			"type": "model",
+			"name": "skinned_anim",
+			"source": "Models/Tests/fbx/skinned_anim.fbx",
+			"x": 25.051685080819887,
+			"y": 19.092312269795073,
+			"z": -0.0009999999999062352,
+			"rotationX": 1.925170163533292e-11,
+			"rotationY": -9.909267588472637e-12,
+			"rotationZ": -1.664784602453935e-24
 		}
 	]
 }
